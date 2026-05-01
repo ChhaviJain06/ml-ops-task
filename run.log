@@ -1,0 +1,28 @@
+2026-05-01T21:35:31 [INFO    ] ============================================================
+2026-05-01T21:35:31 [INFO    ] Job started
+2026-05-01T21:35:31 [INFO    ] ============================================================
+2026-05-01T21:35:31 [INFO    ]   --input    : data.csv
+2026-05-01T21:35:31 [INFO    ]   --config   : config.yaml
+2026-05-01T21:35:31 [INFO    ]   --output   : metrics.json
+2026-05-01T21:35:31 [INFO    ]   --log-file : run.log
+2026-05-01T21:35:31 [INFO    ] [1/4] Loading config ...
+2026-05-01T21:35:31 [INFO    ]       Config loaded  — version='v1', seed=42, window=5
+2026-05-01T21:35:31 [INFO    ]       Random seed set to 42 (numpy)
+2026-05-01T21:35:31 [INFO    ] [2/4] Loading dataset ...
+2026-05-01T21:35:31 [INFO    ]       Rows loaded    : 10000
+2026-05-01T21:35:31 [INFO    ]       Columns        : ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-05-01T21:35:31 [INFO    ]       close — min=41939.2800, max=50949.1600, mean=46028.6774
+2026-05-01T21:35:31 [INFO    ] [3/4] Computing rolling mean (window=5) ...
+2026-05-01T21:35:31 [INFO    ]       Rolling mean computed
+2026-05-01T21:35:31 [INFO    ]       Warm-up rows skipped (NaN)  : 4
+2026-05-01T21:35:31 [INFO    ]       Rows used for signal        : 9996
+2026-05-01T21:35:31 [INFO    ] [4/4] Signal generation complete
+2026-05-01T21:35:31 [INFO    ]       signal=1 (close > mean) : 4,989
+2026-05-01T21:35:31 [INFO    ]       signal=0 (close ≤ mean) : 5,007
+2026-05-01T21:35:31 [INFO    ]       signal_rate             : 0.4991
+2026-05-01T21:35:31 [INFO    ] ============================================================
+2026-05-01T21:35:31 [INFO    ] Metrics written to: metrics.json
+2026-05-01T21:35:31 [INFO    ] Metrics summary   : {"version": "v1", "rows_processed": 10000, "metric": "signal_rate", "value": 0.4991, "latency_ms": 177, "seed": 42, "status": "success"}
+2026-05-01T21:35:31 [INFO    ] ============================================================
+2026-05-01T21:35:31 [INFO    ] Job completed successfully — latency=177 ms
+2026-05-01T21:35:31 [INFO    ] ============================================================
